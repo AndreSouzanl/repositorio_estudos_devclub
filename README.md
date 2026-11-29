@@ -46,6 +46,16 @@ git commit -m "docs: inserindo readme.md"
 git commit -m "feat: adiciona formulário de contato"
 git commit -m "fix: corrige estilo do menu"
 ```
+```bash
+Troca terminal select default Profile control shitf + p
+
+git config --global user.email seu-email
+
+git config --global user.name seu-username
+
+git config --list
+```
+
 
 ---
 
