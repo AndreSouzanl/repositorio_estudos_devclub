@@ -15,16 +15,30 @@
   /* left:20px; */
   /* right:30px;
   bottom: 0; */ 
-  margin:200px;
+  /* margin:200px;
   position: sticky;
   top:20px;
-  left:20px;
+  left:20px; */
+
+  /* position: relative;
+  top: 100px; */
+
+  /* position: absolute;
+  top:50px; */
+  margin-top: 100px;
+  position: relative;
 }
 
 .div-son{
   height: 150px;
   width:150px;
   background-color: #ffff00;
+  /* position: relative;
+  left:50px;
+  top: 50px; */
+  position: absolute;
+  top:20px;
+  left:20px;
 }
 
 .corse{
@@ -33,6 +47,9 @@
   width:100px;
   text-align:center;
   color:#fff;
+  /* position: relative;
+  top: 30px;
+  left: 50px; */
 }
 
 

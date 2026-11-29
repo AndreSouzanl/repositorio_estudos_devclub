@@ -1,0 +1,18 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+
+.container {
+  height:calc(100vh - 200px);
+  width: calc((50vw + 600px) / 2);
+  background: red;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  
+}
+

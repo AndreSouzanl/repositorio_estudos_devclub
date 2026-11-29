@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+h1{
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 2rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 900;
+}
+
+.link {
+  text-decoration: none;
+  margin:10px;
+  background-color: #ff00ff;
+  padding: 6px;
+  color: white;
+  border-radius: 10px;
+}
+
+/* .link:active {
+  color: white;
+  background-color: #00ff;
+} */
+
+/* .link:visited {
+  color:red;
+} */
+
+/* .link:hover {
+  background-color: red;
+  padding: 6px;
+}
+
+input:disabled {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+
+input:focus {
+  border: 1px solid red;
+  outline:none;
+}
+
+.container {
+ width:100px;
+ height:100px;
+ background: red;
+ margin-top: 10px;
+}
+
+.container:empty {
+  background: blue;
+} */
+
+
+li:last-child{
+  color:red;
+}
+/* 
+span:first-of-type{
+  color:#ff515f;
+
+}
+
+p:first-of-type{
+  color:#00f;
+
+} */
+
+.container :not(.excluido){
+  color:red;
+}
+
+li:nth-child(1){
+ color:blue;
+}
+li:nth-child(2){
+ color:green;
+}
+
+li:nth-last-child(1){
+  color:#00ff22;
+}
+li:nth-last-child(2){
+  color:Purple;
+}
+

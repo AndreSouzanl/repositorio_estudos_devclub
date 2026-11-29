@@ -1,0 +1,41 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+  /* input {
+    border:2px solid red;
+    color: blue;
+  }
+
+  input::placeholder{
+    color:#ff1396;
+  }
+
+  p{ 
+    color: #000;
+    margin-top: 15px;
+    margin-left: 10px;
+    text-align: justify;
+  }
+
+  p::first-letter{
+    color: #ff00ff;
+    font-size:32px;
+  }
+
+  p::first-line {
+    color: #ff0000;
+  } */
+
+  a {
+    color:blue;
+  }
+  a::before {
+    content: "—>";
+  }
+  a::after {
+    content: "—>";
+  }
