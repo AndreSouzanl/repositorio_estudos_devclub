@@ -50,10 +50,9 @@ git commit -m "fix: corrige estilo do menu"
 Troca terminal select default Profile control shitf + p
 
 git config --global user.email seu-email
-
 git config --global user.name seu-username
-
 git config --list
+
 ```
 
 
