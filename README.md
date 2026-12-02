@@ -45,6 +45,7 @@ Exemplos:
 git commit -m "docs: inserindo readme.md"
 git commit -m "feat: adiciona formulário de contato"
 git commit -m "fix: corrige estilo do menu"
+
 ```
 ```bash
 Troca terminal select default Profile control shitf + p
@@ -54,10 +55,24 @@ git config --global user.name seu-username
 git config --list
 
 ```
+```bash
+comandos do git
 
-
+Resumo para memorizar
+Comando	             O que faz
+---------------------------------------------------------
+git init	   Inicializa o Git no projeto.
+git add .	   Prepara os arquivos para commit.
+git status	 Verifica o estado dos arquivos.
+git commit	 Registra as alterações.
+git push	   Envia alterações para o GitHub.
+git pull	   Atualiza o projeto com alterações do GitHub.
+----------------------------------------------------------------
+```
 ---
 
 Desenvolvido por **DevSouza**.
 
 _Repositório de estudos — conteúdo em construção._ 
+
+
