@@ -72,6 +72,7 @@ git pull	   Atualiza o projeto com alterações do GitHub.
 git branch nome-da-branch
 
 Comando	                  Função
+-------------------------------------------------------
 git merge             nome	Incorpora uma branch à atual
 git switch main	      Muda para a branch main
 git status	          Verifica o estado do projeto
