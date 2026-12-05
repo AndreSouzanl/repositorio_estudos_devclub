@@ -76,7 +76,7 @@ Comando	                  Função
 git merge             nome	Incorpora uma branch à atual
 git switch main	      Muda para a branch main
 git status	          Verifica o estado do projeto
-git push origin main	Envia as alterações ao GitHub
+git push origin main	Envia as alterações ao GitHub.
 
 
 https://github.com/anuraghazra/github-readme-stats
