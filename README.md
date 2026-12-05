@@ -78,6 +78,12 @@ git switch main	      Muda para a branch main
 git status	          Verifica o estado do projeto
 git push origin main	Envia as alterações ao GitHub
 
+
+https://github.com/anuraghazra/github-readme-stats
+https://dev.to/supritha/how-to-have-an-awesome-github-profile-2jge
+https://dev.to/envoy_/150-badges-for-github-pnk
+https://gist.github.com/rxaviers/7360908
+
 ----------------------------------------------------------------
 ```
 ---
