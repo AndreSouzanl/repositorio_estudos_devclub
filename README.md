@@ -85,6 +85,8 @@ https://dev.to/envoy_/150-badges-for-github-pnk
 https://gist.github.com/rxaviers/7360908
 
 ----------------------------------------------------------------
+Materiais de apoio
+https://devclub.notion.site/Materiais-de-APOIO-57c8b47e3e284583b0a54cdd941c9550
 ```
 ---
 
